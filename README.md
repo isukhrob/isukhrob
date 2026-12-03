@@ -7,10 +7,6 @@
 
 ## 📊 GitHub Stats & Trophies
 <p align="center">
-  <img src="https://streak-stats.demolab.com/?user=isukhrob&theme=nightowl&hide_border=true&cache_seconds=86400" alt="isukhrob's GitHub Streak" width="49%" />
-</p>
-
-<p align="center">
   <img src="https://www.gitskins.com/api/section/stack?username=isukhrob&theme=github-dark&mode=dark" alt="Top Languages" />
 </p>
 <p align="center">
