@@ -12,9 +12,6 @@
 <p align="center">
   <img src="https://www.gitskins.com/api/section/stats?username=isukhrob&theme=github-dark&mode=dark" alt="Sukhrobjon Israelzadeh's GitHub Trophies" />
 </p>
-<p align="center">
-  <img height="280em" src="https://www.gitskins.com/api/section/heatmap?username=isukhrob&theme=github-dark&mode=dark" alt="isukhrob's Activity Graph" />
-</p>
 
 ## 🛠️ Languages & Tools
 
